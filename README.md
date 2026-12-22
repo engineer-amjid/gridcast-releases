@@ -106,7 +106,7 @@ and download the file for your device.
 
 | Device | File | Needs |
 | --- | --- | --- |
-| Android phone | `GridCast-<version>.apk`, or [GridCast.apk](https://github.com/engineer-amjid/gridcast-releases/releases/latest/download/GridCast.apk) | Android 8 or later. Recording the phone's sound needs Android 10. |
+| Android phone | `GridCast-android-<version>.apk`, or [GridCast.apk](https://github.com/engineer-amjid/gridcast-releases/releases/latest/download/GridCast.apk) | Android 8 or later. Recording the phone's sound needs Android 10. |
 | Windows | `GridCast-Setup-<version>.exe` | Windows 10 (1809) or later, 64-bit |
 | Mac | `GridCast-<version>-mac.zip` | macOS 10.15 or later, Apple Silicon or Intel |
 
@@ -176,5 +176,6 @@ debugging switched on, GridCast connects without the app. You find it under
 
 **What are `latest.json` and `GridCast.apk` in each release?**
 `latest.json` tells the installed apps what is new, and is signed so that they
-can trust it. `GridCast.apk` is always the newest phone app, for the QR code
-above.
+can trust it. `GridCast.apk` is the same file as
+`GridCast-android-<version>.apk`, under a name that never changes, so that
+the QR code above always downloads the newest phone app.
