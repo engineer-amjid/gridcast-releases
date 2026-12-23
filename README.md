@@ -30,7 +30,7 @@ GridCast **only shows** the phones. It cannot tap, type or control anything on
 them, so people can lend you their phone without worry.
 
 <p align="center">
-  <img src="images/desktop-window.png" alt="The GridCast window, ready to connect a phone" width="820">
+  <img src="images/desktop-window.png" alt="Three phones side by side in the GridCast window, with a circle and an arrow drawn over one of them" width="820">
 </p>
 
 ## What you can do
@@ -43,9 +43,20 @@ them, so people can lend you their phone without worry.
   with their names, for a meeting or a class.
 - **Record.** Record one phone, or several together in one video, with the
   phone's sound and a microphone. Pause and resume whenever you like.
+- **Instant replay.** Switch it on, and GridCast keeps the last 30 seconds, 1
+  minute or 2 minutes. When something happens, save it afterwards. It is off
+  until you want it.
 - **Screenshots.** Save or copy the screen of any phone in one click.
+- **Draw while you explain.** Use a pen, arrows and circles over the phones.
+  Drawings can fade by themselves, and never appear on the phones or in
+  recordings.
+- **Share in a browser.** People on the same network open a link, or scan a QR
+  code, and watch along without installing anything. The phones show how many
+  browsers are watching.
 - **Blur private areas.** Draw over a part of a phone's screen, and recordings
   hide it. To hide notifications, draw over the top.
+- **Your settings.** Choose the picture quality, the folders for videos and
+  screenshots, and how recordings start.
 - **Names you recognize.** Rename each phone, for example "Test phone 2" or
   "Sara's Samsung".
 - **Updates by themselves.** The apps tell you when a new version is out.
@@ -82,21 +93,45 @@ are paired. After that, casting takes one click.
   <img src="images/desktop-intro-3.png" alt="Casting from the side menu" width="720">
 </p>
 
+Before Android asks for permission, the phone app reminds you how to keep
+private things out of sight: turn on Do Not Disturb or, on Android 14 and
+later, share only one app. You can switch this reminder off.
+
+While it casts, the phone shows how good the connection is, with a tip if it is
+weak.
+
 <p align="center">
   <img src="images/phone-welcome.png" alt="The phone app's welcome screen" width="230">
   &nbsp;&nbsp;
-  <img src="images/phone-casting.png" alt="The phone while it casts" width="230">
-  &nbsp;&nbsp;
-  <img src="images/phone-recorded.png" alt="The phone shows when it is being recorded" width="230">
+  <img src="images/phone-weak.png" alt="The phone while it casts, with a tip for a weak connection" width="230">
 </p>
 
-### 3. Record and keep it private
+### 3. Keep what matters
 
-The phone always shows that it is casting, and tells its user when the
-computer records it. They can pause or stop at any time.
+Take a screenshot, record a video, or save what just happened with instant
+replay. Right-click a phone to blur what a video must not show.
 
 <p align="center">
-  <img src="images/desktop-intro-4.png" alt="Recording with a blurred area" width="720">
+  <img src="images/desktop-intro-4.png" alt="Screenshots, recordings and instant replay" width="720">
+</p>
+
+### 4. Show it to others
+
+Draw over the phones, present them full screen, or share a link with people on
+the same network.
+
+<p align="center">
+  <img src="images/desktop-intro-5.png" alt="Drawing, sharing and presenting" width="720">
+</p>
+
+The phone always shows that it is casting. It also tells its user when the
+computer records it, and when others watch in a browser. They can pause or stop
+at any time.
+
+<p align="center">
+  <img src="images/phone-recorded.png" alt="The phone shows when it is being recorded" width="230">
+  &nbsp;&nbsp;
+  <img src="images/phone-watched.png" alt="The phone shows that three browsers are watching" width="230">
 </p>
 
 ## Download and install
@@ -140,9 +175,13 @@ devices on your local network, allow it: that is how it finds your phones.
 - **Your network only.** The picture goes straight from the phone to your
   computer, encrypted. It never goes over the internet, and no account is
   needed.
+- **Sharing is up to you.** Share in a browser is off until you start it, and
+  works only on your local network. Every start makes a new link, and everyone
+  who has it sees all phones in the window. This part is not encrypted, so use
+  it on a network you trust.
 - **You stay in charge.** A computer has to be paired with a code typed on the
-  phone. The phone shows when it is casting and when it is being recorded, and
-  its user can pause or stop at any time.
+  phone, or its QR code. The phone shows when it is casting, recorded or shared,
+  and its user can pause or stop at any time.
 - **Safe updates.** Every update is signed. The apps check that signature and
   install nothing else.
 
@@ -166,8 +205,16 @@ computer are on the same Wi-Fi. Some guest and office networks keep devices
 apart; a USB cable works there.
 
 **The picture is blurry or delayed.**
-Choose a lower **Quality** at the top of the window, move closer to the router,
-or use a USB cable.
+The phone app shows whether the connection is good, fair or weak. Move closer
+to the router, use a USB cable, or choose a lower quality under **View** at the
+top of the window.
+
+**Where are my videos and screenshots?**
+Choose **Saved** at the top of the window to open the folders. You can change
+them in **Settings**.
+
+**Do people who watch in a browser see blurred areas?**
+Yes. Blurring is only for recordings. To hide a phone from viewers, pause it.
 
 **Can I use it without the phone app?**
 Yes, if you know Android's developer mode: with USB debugging or wireless
