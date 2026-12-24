@@ -48,11 +48,11 @@ them, so people can lend you their phone without worry.
   until you want it.
 - **Screenshots.** Save or copy the screen of any phone in one click.
 - **Draw while you explain.** Use a pen, arrows and circles over the phones.
-  Drawings can fade by themselves, and never appear on the phones or in
-  recordings.
+  Drawings can fade by themselves. They also appear in recordings and
+  screenshots, unless you switch that off, and never on the phones.
 - **Share in a browser.** People on the same network open a link, or scan a QR
-  code, and watch along without installing anything. The phones show how many
-  browsers are watching.
+  code, and watch along without installing anything, once you allow them. They
+  see your drawings live, and the phones show how many browsers are watching.
 - **Blur private areas.** Draw over a part of a phone's screen, and recordings
   hide it. To hide notifications, draw over the top.
 - **Your settings.** Choose the picture quality, the folders for videos and
@@ -124,6 +124,22 @@ the same network.
   <img src="images/desktop-intro-5.png" alt="Drawing, sharing and presenting" width="720">
 </p>
 
+When someone opens the link, GridCast asks you first. They see nothing until
+you choose **Allow**. If you are not sure who it is, ask them for the number on
+their page.
+
+<p align="center">
+  <img src="images/desktop-share-request.png" alt="A card asks whether Viewer 1 may watch, with the buttons Block, Don't allow and Allow" width="480">
+</p>
+
+You can also require a 6-digit code before anyone can ask, or let everyone with
+the link watch at once. The Share window lists who is watching, and you can
+remove anyone at any time.
+
+<p align="center">
+  <img src="images/desktop-share-choices.png" alt="The Share window with the link, the code, and the choices Share after approval and Require a code also" width="520">
+</p>
+
 The phone always shows that it is casting. It also tells its user when the
 computer records it, and when others watch in a browser. They can pause or stop
 at any time.
@@ -176,9 +192,10 @@ devices on your local network, allow it: that is how it finds your phones.
   computer, encrypted. It never goes over the internet, and no account is
   needed.
 - **Sharing is up to you.** Share in a browser is off until you start it, and
-  works only on your local network. Every start makes a new link, and everyone
-  who has it sees all phones in the window. This part is not encrypted, so use
-  it on a network you trust.
+  works only on your local network. Every start makes a new link, and nobody
+  who opens it sees anything until you allow it, unless you switch that off.
+  Viewers see all phones in the window. This part is not encrypted, so use it on
+  a network you trust.
 - **You stay in charge.** A computer has to be paired with a code typed on the
   phone, or its QR code. The phone shows when it is casting, recorded or shared,
   and its user can pause or stop at any time.
@@ -215,6 +232,10 @@ them in **Settings**.
 
 **Do people who watch in a browser see blurred areas?**
 Yes. Blurring is only for recordings. To hide a phone from viewers, pause it.
+
+**Do my drawings appear in videos?**
+Yes, in recordings and screenshots, but not in instant replays. To leave them
+out, use the camera button in the drawing tools, or **Settings → Recording**.
 
 **Can I use it without the phone app?**
 Yes, if you know Android's developer mode: with USB debugging or wireless
