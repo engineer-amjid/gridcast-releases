@@ -39,6 +39,8 @@ them, so people can lend you their phone without worry.
   rearranges itself as phones come and go.
 - **Wi-Fi or USB cable.** Cast over the same Wi-Fi as the computer, or plug the
   phone in for the least delay. If a phone is reachable both ways, you choose.
+- **Show a computer too.** Another Mac or Windows PC can appear next to the phones:
+  its whole screen, or only one window.
 - **Focus and present.** Open one phone large, or show all of them full screen
   with their names, for a meeting or a class.
 - **Record.** Record one phone, or several together in one video, with the
@@ -150,6 +152,25 @@ at any time.
   <img src="images/phone-watched.png" alt="The phone shows that three browsers are watching" width="230">
 </p>
 
+### 5. Show a computer
+
+Another Mac or Windows PC can be a tile in the grid, next to the phones.
+
+<p align="center">
+  <img src="images/desktop-intro-computer.png" alt="A computer shown next to a phone" width="720">
+</p>
+
+1. Install GridCast 1.1.6 or later on both computers, on the same network.
+2. On the computer to be seen, choose **Show this computer** at the bottom of
+   the side menu, and turn on **Let others show this computer**. It is off until
+   someone does that.
+3. On the other computer, choose **Cast** next to its name.
+
+The person at the computer to be seen is asked every time. The first time, they
+also type a code from the other computer. Then they choose a screen or one
+window, and can pause or stop at any time. There is no sound, and nobody can
+control it.
+
 ## Download and install
 
 Open the [newest release](https://github.com/engineer-amjid/gridcast-releases/releases/latest)
@@ -158,8 +179,8 @@ and download the file for your device.
 | Device | File | Needs |
 | --- | --- | --- |
 | Android phone | `GridCast-android-<version>.apk`, or [GridCast.apk](https://github.com/engineer-amjid/gridcast-releases/releases/latest/download/GridCast.apk) | Android 8 or later. Recording the phone's sound needs Android 10. |
-| Windows | `GridCast-Setup-<version>.exe` | Windows 10 (1809) or later, 64-bit |
-| Mac | `GridCast-<version>-mac.zip` | macOS 10.15 or later, Apple Silicon or Intel |
+| Windows | `GridCast-Setup-<version>.exe` | Windows 10 (1809) or later, 64-bit. To be shown on another computer: version 1903. |
+| Mac | `GridCast-<version>-mac.zip` | macOS 12 or later, Apple Silicon or Intel. To be shown on another computer: macOS 14. |
 
 ### Android
 
@@ -187,9 +208,9 @@ devices on your local network, allow it: that is how it finds your phones.
 
 ## Privacy and security
 
-- **View only.** GridCast cannot control a phone.
-- **Your network only.** The picture goes straight from the phone to your
-  computer, encrypted. It never goes over the internet, and no account is
+- **View only.** GridCast cannot control a phone or another computer.
+- **Your network only.** The picture goes straight from the phone or
+  computer that is shown to yours, encrypted. It never goes over the internet, and no account is
   needed.
 - **Sharing is up to you.** Share in a browser is off until you start it, and
   works only on your local network. Every start makes a new link, and nobody
