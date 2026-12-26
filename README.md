@@ -41,6 +41,8 @@ them, so people can lend you their phone without worry.
   phone in for the least delay. If a phone is reachable both ways, you choose.
 - **Show a computer too.** Another Mac or Windows PC can appear next to the phones:
   its whole screen, or only one window.
+- **Phone to phone.** Watch another phone, or a computer, on your own phone. No
+  computer is needed in between.
 - **Focus and present.** Open one phone large, or show all of them full screen
   with their names, for a meeting or a class.
 - **Record.** Record one phone, or several together in one video, with the
@@ -170,6 +172,28 @@ The person at the computer to be seen is asked every time. The first time, they
 also type a code from the other computer. Then they choose a screen or one
 window, and can pause or stop at any time. There is no sound, and nobody can
 control it.
+
+### 6. Watch on a phone
+
+No computer at hand? One phone can show another, for example to help someone or
+to share photos.
+
+<p align="center">
+  <img src="images/phone-watch-list.png" alt="The page Watch another device, with a phone in the list" width="230">
+  &nbsp;&nbsp;
+  <img src="images/phone-watch-code.png" alt="The 6-digit code to type on the other phone" width="230">
+</p>
+
+1. Put both phones on the same Wi-Fi, or connect one to the other's hotspot.
+2. On the phone that watches, open GridCast and tap **Watch another device**. It
+   needs GridCast 1.1.6 or later.
+3. Open GridCast on the other phone. To watch a computer instead, turn on
+   **Show this computer** there.
+4. Tap **Watch** next to its name.
+
+The other person is asked every time, and types a code the first time. The
+picture turns with the other phone, and both sides can stop at any time. It shows
+one device at a time, without sound.
 
 ## Download and install
 
